@@ -9,6 +9,7 @@ _What is eight-cla?_
 That's really simple:
 
 first, I'm a student, a middle school student and the class I'm in a class called 8 class,so,it's titled eight-cla (8 class)
+
 second, as you know, this is a Minecraft Mod, in the mod, there're something interesting about my class (teacher, classmate or even me)
 
 **Hope you enjoy playing**
